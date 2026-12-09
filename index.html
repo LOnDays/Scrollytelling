@@ -9,43 +9,42 @@
     --cmcl-green: #006837;
     --cmcl-green-dark: #004d28;
     --cmcl-green-light: #e6f4ed;
-    --cmcl-black: #111827;
+    --cmcl-black: #000000;
     --pac-gold: #D9A026;
     --pac-blue: #005A8D;
-    --bg: #f8fafc;
+    --bg: #ffffff;
     --card: #ffffff;
-    --text: #111827;
-    --muted: #4b5563;
-    --border: #e5e7eb;
+    --text: #000000;
+    --muted: #111111;
+    --border: #d1d5db;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background: var(--bg);
-    color: var(--text);
+    color: #000000;
     line-height: 1.6;
   }
-  a { color: var(--cmcl-green); }
+  a { color: var(--cmcl-green); font-weight: 600; }
 
   /* Top Institutional Header - CMCL Official Green & Black */
   header.hero {
-    background: linear-gradient(135deg, var(--cmcl-green-dark) 0%, var(--cmcl-green) 100%);
-    color: #fff;
+    background: var(--cmcl-green);
+    color: #ffffff;
     padding: 52px 24px 64px;
-    border-bottom: 5px solid var(--cmcl-black);
+    border-bottom: 5px solid #000000;
   }
   .container { max-width: 1180px; margin: 0 auto; }
   .badge {
     display: inline-block;
-    background: rgba(255, 255, 255, 0.14);
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: #ffffff;
+    color: #000000;
     font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-weight: 800;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     padding: 5px 12px;
-    border-radius: 999px;
+    border-radius: 6px;
     margin-bottom: 16px;
   }
   .pac-symbols {
@@ -64,16 +63,17 @@
     font-weight: 800;
     max-width: 840px;
     margin-bottom: 14px;
+    color: #ffffff;
   }
   header.hero p.lead {
     font-size: 17px;
-    color: #e6f4ed;
+    color: #ffffff;
     max-width: 780px;
     margin-bottom: 28px;
   }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
   .btn-primary {
-    background: var(--cmcl-black);
+    background: #000000;
     color: #ffffff;
     font-weight: 700;
     font-size: 14px;
@@ -83,61 +83,60 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    border: 1px solid #374151;
+    border: 1px solid #000000;
     cursor: pointer;
   }
   .btn-primary:hover { background: #1f2937; }
   .btn-secondary {
     background: #ffffff;
-    color: var(--cmcl-green-dark);
+    color: #000000;
     font-weight: 700;
     font-size: 14px;
     padding: 12px 20px;
     border-radius: 6px;
     text-decoration: none;
-    border: none;
+    border: 1px solid #000000;
   }
   .btn-secondary:hover { background: #f3f4f6; }
 
-  /* KPI Strip */
+  /* KPI Strip - 3 clean cards, no confusing "Sem ação" card */
   .kpi-strip {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
     margin-top: -34px;
     padding: 0 24px;
   }
   .kpi-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--cmcl-green);
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-top: 4px solid #000000;
     border-radius: 10px;
-    padding: 20px 22px;
-    box-shadow: 0 6px 20px rgba(17, 24, 39, 0.06);
+    padding: 22px 24px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
   }
   .kpi-card .label {
     font-size: 12px;
-    font-weight: 700;
+    font-weight: 800;
     text-transform: uppercase;
-    color: var(--muted);
+    color: #000000;
     letter-spacing: 0.03em;
   }
   .kpi-card .value {
-    font-size: 26px;
+    font-size: 28px;
     font-weight: 800;
-    color: var(--cmcl-black);
-    margin: 4px 0;
+    color: #000000;
+    margin: 6px 0;
   }
-  .kpi-card .sub { font-size: 13px; color: var(--muted); }
+  .kpi-card .sub { font-size: 13.5px; color: #000000; }
 
   /* Sticky Navigation */
   nav.subnav {
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255,255,255,0.96);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--border);
+    background: #ffffff;
+    border-bottom: 2px solid #e5e7eb;
     margin-top: 32px;
   }
   nav.subnav .container {
@@ -148,8 +147,8 @@
   }
   nav.subnav a {
     text-decoration: none;
-    color: var(--muted);
-    font-weight: 600;
+    color: #000000;
+    font-weight: 700;
     font-size: 14px;
     padding: 14px 4px;
     border-bottom: 3px solid transparent;
@@ -161,61 +160,66 @@
   }
 
   /* Scrollytelling Section */
-  section.scrolly-section { padding: 64px 24px; }
+  section.scrolly-section { padding: 64px 24px; background: #ffffff; }
   .section-header { margin-bottom: 36px; }
   .section-header .eyebrow {
     font-size: 12px;
-    font-weight: 700;
+    font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--cmcl-green);
     margin-bottom: 6px;
   }
-  .section-header h2 { font-size: clamp(22px, 3vw, 28px); font-weight: 800; color: var(--text); }
+  .section-header h2 {
+    font-size: clamp(22px, 3vw, 28px);
+    font-weight: 800;
+    color: #000000;
+    word-wrap: break-word;
+  }
 
   .scrolly-grid {
     display: grid;
-    grid-template-columns: 1.05fr 1fr;
+    grid-template-columns: 1.08fr 1fr;
     gap: 40px;
     align-items: start;
   }
   .sticky-graphic {
     position: sticky;
     top: 84px;
-    background: var(--card);
-    border: 1px solid var(--border);
+    background: #ffffff;
+    border: 1px solid #d1d5db;
     border-radius: 12px;
     padding: 26px;
-    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
   }
   .steps-col { display: flex; flex-direction: column; gap: 32vh; padding-bottom: 10vh; }
   .step-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-left: 5px solid #d1d5db;
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-left: 5px solid #9ca3af;
     border-radius: 10px;
     padding: 26px;
-    opacity: 0.55;
+    opacity: 0.6;
     transition: all 0.25s ease;
   }
   .step-card.is-active {
     opacity: 1;
     border-left-color: var(--cmcl-green);
-    box-shadow: 0 10px 25px rgba(0, 104, 55, 0.09);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
   }
-  .step-card h3 { font-size: 19px; margin-bottom: 10px; color: var(--cmcl-green-dark); }
-  .step-card p { font-size: 15px; color: #374151; margin-bottom: 10px; }
+  .step-card h3 { font-size: 19px; margin-bottom: 10px; color: #000000; font-weight: 800; }
+  .step-card p { font-size: 15px; color: #000000; margin-bottom: 10px; }
 
   /* Visual bars in sticky panel */
   .bar-group { margin: 18px 0; }
-  .bar-label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 6px; gap: 8px; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 6px; gap: 8px; color: #000000; }
   .bar-track { height: 22px; background: #e5e7eb; border-radius: 6px; overflow: hidden; display: flex; }
   .bar-seg { height: 100%; transition: width 0.5s ease; }
 
   /* Matrix Explorer */
   .explorer-box {
-    background: var(--card);
-    border: 1px solid var(--border);
+    background: #ffffff;
+    border: 1px solid #d1d5db;
     border-radius: 12px;
     padding: 24px;
   }
@@ -228,10 +232,11 @@
   .filters-row input, .filters-row select {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid #d1d5db;
+    border: 1px solid #9ca3af;
     border-radius: 6px;
     font-size: 14px;
-    background: #fff;
+    background: #ffffff;
+    color: #000000;
   }
   .summary-bar {
     display: flex;
@@ -239,28 +244,30 @@
     gap: 16px;
     justify-content: space-between;
     align-items: center;
-    background: var(--cmcl-green-light);
-    border: 1px solid #bbf7d0;
+    background: #f3f4f6;
+    border: 1px solid #d1d5db;
     padding: 12px 16px;
     border-radius: 8px;
     margin-bottom: 16px;
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 700;
+    color: #000000;
   }
   .table-wrap { overflow-x: auto; }
-  table.actions-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.actions-table { width: 100%; border-collapse: collapse; font-size: 14px; color: #000000; }
   table.actions-table th {
     text-align: left;
-    background: var(--cmcl-green);
-    color: #fff;
+    background: #000000;
+    color: #ffffff;
     padding: 11px 12px;
-    font-weight: 600;
+    font-weight: 700;
     white-space: nowrap;
   }
   table.actions-table td {
     padding: 11px 12px;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid #e5e7eb;
     vertical-align: top;
+    color: #000000;
   }
   table.actions-table tr.main-row { cursor: pointer; }
   table.actions-table tr.main-row:hover { background: #f9fafb; }
@@ -271,13 +278,13 @@
     font-size: 11px;
     font-weight: 700;
   }
-  .pill-p { background: #dcfce7; color: #166534; border: 1px solid #22c55e; }
-  .pill-c { background: #f3f4f6; color: #4b5563; }
-  .pill-inv { background: #111827; color: #ffffff; }
-  .pill-cor { background: #e5e7eb; color: #1f2937; }
+  .pill-p { background: #dcfce7; color: #000000; border: 1px solid #006837; }
+  .pill-c { background: #f3f4f6; color: #000000; border: 1px solid #d1d5db; }
+  .pill-inv { background: #000000; color: #ffffff; }
+  .pill-cor { background: #e5e7eb; color: #000000; }
   .detail-row { display: none; background: #f9fafb; }
   .detail-row.open { display: table-row; }
-  .detail-box { padding: 14px 16px; border-left: 4px solid var(--cmcl-green); font-size: 13px; color: #374151; }
+  .detail-box { padding: 14px 16px; border-left: 4px solid var(--cmcl-green); font-size: 13px; color: #000000; }
 
   /* Indicators & Timeline */
   .ind-grid {
@@ -286,19 +293,20 @@
     gap: 14px;
   }
   .ind-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--cmcl-green);
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-left: 4px solid var(--cmcl-green);
     border-radius: 8px;
     padding: 14px 16px;
+    color: #000000;
   }
   .ind-card .num { font-size: 11px; font-weight: 800; color: var(--cmcl-green); text-transform: uppercase; }
-  .ind-card .title { font-size: 14px; font-weight: 600; margin: 4px 0 6px; }
-  .ind-card .src { font-size: 12px; color: var(--muted); }
+  .ind-card .title { font-size: 14px; font-weight: 700; margin: 4px 0 6px; color: #000000; }
+  .ind-card .src { font-size: 12px; color: #000000; }
 
-  .timeline-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 14px; border: 1px solid var(--border); }
-  .timeline-table th { background: var(--cmcl-black); color: #fff; padding: 10px 12px; text-align: left; }
-  .timeline-table td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  .timeline-table { width: 100%; border-collapse: collapse; background: #ffffff; font-size: 14px; border: 1px solid #d1d5db; color: #000000; }
+  .timeline-table th { background: #000000; color: #ffffff; padding: 10px 12px; text-align: left; }
+  .timeline-table td { padding: 10px 12px; border-bottom: 1px solid #e5e7eb; color: #000000; }
   .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--cmcl-green); }
 
   .filter-btn {
@@ -307,19 +315,19 @@
     font-size: 13px;
     font-weight: 700;
     cursor: pointer;
-    border: 1px solid #d1d5db;
+    border: 1px solid #000000;
     background: #ffffff;
-    color: #111827;
+    color: #000000;
   }
   .filter-btn.active {
-    background: var(--cmcl-green);
+    background: #000000;
     color: #ffffff;
-    border-color: var(--cmcl-green);
+    border-color: #000000;
   }
 
   footer {
-    background: var(--cmcl-black);
-    color: #9ca3af;
+    background: #000000;
+    color: #ffffff;
     padding: 36px 24px;
     font-size: 13px;
     margin-top: 64px;
@@ -367,17 +375,12 @@
     <div class="kpi-card">
       <div class="label">42 Ações Prioritárias [P]</div>
       <div class="value">11 095 000 €</div>
-      <div class="sub">68% do investimento global</div>
-    </div>
-    <div class="kpi-card">
-      <div class="label">Restantes 81 Ações (Excl. 13.7)</div>
-      <div class="value">7 997 500 €</div>
-      <div class="sub">Fajã das Galinhas (13.7) = 8,28 M€</div>
+      <div class="sub">68% do investimento global (inclui 8,28 M€ da Ação 13.7)</div>
     </div>
     <div class="kpi-card">
       <div class="label">Tipologia de Despesa</div>
       <div class="value">91% / 9%</div>
-      <div class="sub">14,88 M€ Investimento • 1,40 M€ Corrente</div>
+      <div class="sub">14,88 M€ Investimento (31) • 1,40 M€ Corrente (51)</div>
     </div>
   </div>
 </div>
@@ -401,11 +404,11 @@
 
     <div class="scrolly-grid">
       <div class="sticky-graphic" id="finance-graphic">
-        <div style="font-size:12px; font-weight:700; text-transform:uppercase; color:var(--cmcl-green); margin-bottom:6px;" id="fin-kicker">
+        <div style="font-size:12px; font-weight:800; text-transform:uppercase; color:var(--cmcl-green); margin-bottom:6px;" id="fin-kicker">
           Visão 1 de 4 • Repartição por Prioridade
         </div>
-        <h3 style="font-size:20px; margin-bottom:14px;" id="fin-title">16 277 500 € distribuídos por 82 ações</h3>
-        <p style="font-size:14px; color:var(--muted); margin-bottom:18px;" id="fin-desc">
+        <h3 style="font-size:20px; margin-bottom:14px; color:#000000;" id="fin-title">16 277 500 € distribuídos por 82 ações</h3>
+        <p style="font-size:14px; color:#000000; margin-bottom:18px;" id="fin-desc">
           As 42 ações selecionadas como prioritárias [P] concentram 68% do esforço financeiro estimado para o quadriénio 2027–2030.
         </p>
 
@@ -416,11 +419,11 @@
           </div>
           <div class="bar-group">
             <div class="bar-label"><span>40 Ações Complementares (32%)</span><span>5 182 500 €</span></div>
-            <div class="bar-track"><div class="bar-seg" style="width:31.84%; background:#111827;"></div></div>
+            <div class="bar-track"><div class="bar-seg" style="width:31.84%; background:#000000;"></div></div>
           </div>
         </div>
 
-        <div style="margin-top:20px; padding-top:14px; border-top:1px solid var(--border); font-size:12px; color:var(--muted);">
+        <div style="margin-top:20px; padding-top:14px; border-top:1px solid #d1d5db; font-size:12px; color:#000000;">
           Fonte: Relatório #7 (VF, dezembro 2026), Secção 3.2 — valores previsionais sem IVA.
         </div>
       </div>
@@ -454,8 +457,8 @@
   </div>
 </section>
 
-<!-- SECTION 2: GOVERNANÇA CLAC (FIGURA 1 EXATA DO RELATÓRIO) -->
-<section id="governanca" class="scrolly-section" style="background:#fff; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+<!-- SECTION 2: GOVERNANÇA CLAC (FIGURA 1 EXATA DO RELATÓRIO, LETRAS A PRETO E SEM CORTES) -->
+<section id="governanca" class="scrolly-section" style="border-top:1px solid #e5e7eb; border-bottom:1px solid #e5e7eb;">
   <div class="container">
     <div class="section-header">
       <div class="eyebrow">Capítulo 1 • Modelo de Governança</div>
@@ -464,40 +467,43 @@
 
     <div class="scrolly-grid">
       <div class="sticky-graphic">
-        <!-- SVG Diagram matching Figure 1 of Report #7 (page 5) -->
-        <svg viewBox="0 0 540 290" style="width:100%; height:auto; display:block;" role="img" aria-label="Figura 1. Conselho Local para a Ação Climática de Câmara de Lobos">
+        <!-- SVG Diagram matching Figure 1 of Report #7 (page 5) with clean layout and black labels -->
+        <svg viewBox="0 0 600 320" style="width:100%; height:auto; display:block;" role="img" aria-label="Figura 1. Conselho Local para a Ação Climática de Câmara de Lobos">
           <!-- Right background box -->
-          <rect x="275" y="10" width="255" height="270" rx="6" fill="#f3f4f6" />
-          <text x="292" y="38" font-size="15" font-weight="800" fill="#111827">CLAC</text>
-          <text x="292" y="56" font-size="11.5" font-weight="800" fill="#111827">CONSELHO LOCAL PARA A AÇÃO CLIMÁTICA</text>
+          <rect x="305" y="10" width="285" height="300" rx="6" fill="#f3f4f6" />
+          <text x="322" y="40" font-size="16" font-weight="800" fill="#000000">CLAC</text>
+          <text x="322" y="58" font-size="11.5" font-weight="800" fill="#000000">CONSELHO LOCAL PARA A AÇÃO CLIMÁTICA</text>
 
           <!-- Outer Circle: Acompanhamento (Blue #005A8D) -->
-          <circle id="svg-ring-2" cx="145" cy="145" r="132" fill="#005A8D" style="transition: opacity 0.3s;" />
-          <text x="145" y="263" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Acompanhamento</text>
+          <circle id="svg-ring-2" cx="155" cy="160" r="142" fill="#005A8D" style="transition: opacity 0.3s;" />
+          <!-- White pill behind text for 100% black contrast -->
+          <rect x="92" y="274" width="126" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+          <text x="155" y="288" text-anchor="middle" font-size="11.5" font-weight="800" fill="#000000">Acompanhamento</text>
 
           <!-- Middle Circle: Operacionalização (Green #1E7E3E) -->
-          <circle id="svg-ring-1" cx="145" cy="166" r="102" fill="#1E7E3E" style="transition: opacity 0.3s;" />
-          <text x="145" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Operacionalização</text>
+          <circle id="svg-ring-1" cx="155" cy="176" r="106" fill="#1E7E3E" style="transition: opacity 0.3s;" />
+          <rect x="94" y="242" width="122" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+          <text x="155" y="256" text-anchor="middle" font-size="11.5" font-weight="800" fill="#000000">Operacionalização</text>
 
           <!-- Inner Circle: Liderança (Gold #D9A026) -->
-          <circle id="svg-ring-0" cx="145" cy="186" r="72" fill="#D9A026" style="transition: opacity 0.3s;" />
-          <text x="145" y="166" text-anchor="middle" font-size="16" font-weight="800" fill="#111827">Liderança</text>
+          <circle id="svg-ring-0" cx="155" cy="192" r="72" fill="#D9A026" style="transition: opacity 0.3s;" />
+          <text x="155" y="182" text-anchor="middle" font-size="16" font-weight="800" fill="#000000">Liderança</text>
 
           <!-- Callout Line 1: Liderança -->
-          <line x1="145" y1="114" x2="285" y2="114" stroke="#D9A026" stroke-width="3.5" />
-          <text x="292" y="117" font-size="12" font-weight="800" fill="#111827">CM Câmara de Lobos</text>
-          <text x="292" y="133" font-size="11.5" fill="#374151">Presidência e/ou Vereação</text>
+          <line x1="155" y1="120" x2="315" y2="120" stroke="#D9A026" stroke-width="3.5" />
+          <text x="322" y="122" font-size="12.5" font-weight="800" fill="#000000">CM Câmara de Lobos</text>
+          <text x="322" y="138" font-size="12" fill="#000000">Presidência e/ou Vereação</text>
 
           <!-- Callout Line 2: Operacionalização -->
-          <line x1="145" y1="237" x2="285" y2="237" stroke="#1E7E3E" stroke-width="3.5" />
-          <text x="292" y="232" font-size="12" font-weight="800" fill="#111827">CM Câmara de Lobos</text>
-          <text x="292" y="246" font-size="10.5" fill="#374151">Divisão de Ambiente e Gestão Urbana</text>
+          <line x1="216" y1="252" x2="315" y2="252" stroke="#1E7E3E" stroke-width="3.5" />
+          <text x="322" y="244" font-size="12.5" font-weight="800" fill="#000000">CM Câmara de Lobos</text>
+          <text x="322" y="260" font-size="11.5" fill="#000000">Divisão de Ambiente e Gestão Urbana</text>
 
           <!-- Callout Line 3: Acompanhamento -->
-          <line x1="145" y1="272" x2="285" y2="272" stroke="#005A8D" stroke-width="3.5" />
-          <text x="292" y="274" font-size="12" font-weight="800" fill="#111827">Stakeholders</text>
+          <line x1="218" y1="286" x2="315" y2="286" stroke="#005A8D" stroke-width="3.5" />
+          <text x="322" y="290" font-size="12.5" font-weight="800" fill="#000000">Stakeholders</text>
         </svg>
-        <p style="font-size:12px; color:var(--muted); margin-top:12px; text-align:center;">
+        <p style="font-size:12px; color:#000000; margin-top:12px; text-align:center;">
           Figura 1 do Relatório #7 — Conselho Local para a Ação Climática de Câmara de Lobos (CLAC Câmara de Lobos).
         </p>
       </div>
@@ -568,7 +574,7 @@
 
       <div class="summary-bar">
         <span id="filteredCount">A mostrar 68 entradas (82 ações)</span>
-        <span id="filteredTotal" style="color:var(--cmcl-green-dark); font-size:16px;">Total selecionado: 16 277 500 €</span>
+        <span id="filteredTotal" style="color:#000000; font-size:16px;">Total selecionado: 16 277 500 €</span>
       </div>
 
       <div class="table-wrap">
@@ -586,7 +592,7 @@
           <tbody id="actionsBody"></tbody>
         </table>
       </div>
-      <p style="font-size:12px; color:var(--muted); margin-top:12px;">
+      <p style="font-size:12px; color:#000000; margin-top:12px;">
         Clique em qualquer linha para expandir a base da estimativa e as referências de benchmarking (com ligação direta ao Portal BASE).
       </p>
     </div>
@@ -594,7 +600,7 @@
 </section>
 
 <!-- SECTION 4: MONITORIZAÇÃO -->
-<section id="monitorizacao" class="scrolly-section" style="background:#fff; border-top:1px solid var(--border);">
+<section id="monitorizacao" class="scrolly-section" style="border-top:1px solid #e5e7eb;">
   <div class="container">
     <div class="section-header">
       <div class="eyebrow">Capítulo 4 • Modelo de Monitorização</div>
@@ -610,7 +616,7 @@
 
     <div class="ind-grid" id="indicatorsGrid" style="margin-bottom:48px;"></div>
 
-    <h3 style="font-size:20px; margin-bottom:16px;">Planeamento das Fases Subsequentes de Monitorização (Figura 8)</h3>
+    <h3 style="font-size:20px; margin-bottom:16px; color:#000000;">Planeamento das Fases Subsequentes de Monitorização (Figura 8)</h3>
     <div class="table-wrap">
       <table class="timeline-table">
         <thead>
@@ -813,7 +819,7 @@ function renderActions() {
       <td style="white-space:nowrap; font-weight:700;">${fmtEuro(a.val)}</td>
       <td><span class="pill ${a.nat === 'Investimento' ? 'pill-inv' : 'pill-cor'}">${a.nat}</span></td>
       <td>${a.p ? '<span class="pill pill-p">Prioritária [P]</span>' : '<span class="pill pill-c">Complementar</span>'}</td>
-      <td style="font-size:13px; color:#4b5563;">${a.src}</td>
+      <td style="font-size:13px; color:#000000;">${a.src}</td>
     </tr>
     <tr class="detail-row" id="detail-${idx}">
       <td colspan="6">
@@ -850,7 +856,7 @@ const FIN_VIEWS = [
     desc: "As 42 ações selecionadas como prioritárias [P] concentram 68% do esforço financeiro estimado para o quadriénio 2027–2030.",
     bars: [
       { label: "42 Ações Prioritárias [P] (68%)", val: "11 095 000 €", pct: 68.16, color: "#006837" },
-      { label: "40 Ações Complementares (32%)", val: "5 182 500 €", pct: 31.84, color: "#111827" }
+      { label: "40 Ações Complementares (32%)", val: "5 182 500 €", pct: 31.84, color: "#000000" }
     ]
   },
   {
@@ -860,7 +866,7 @@ const FIN_VIEWS = [
     bars: [
       { label: "Ação 13.7 — Fajã das Galinhas (51%)", val: "8 280 000 €", pct: 50.87, color: "#D9A026" },
       { label: "Restantes 41 Ações Prioritárias (17%)", val: "2 815 000 €", pct: 17.29, color: "#006837" },
-      { label: "40 Ações Complementares (32%)", val: "5 182 500 €", pct: 31.84, color: "#111827" }
+      { label: "40 Ações Complementares (32%)", val: "5 182 500 €", pct: 31.84, color: "#000000" }
     ]
   },
   {
@@ -869,7 +875,7 @@ const FIN_VIEWS = [
     desc: "31 ações de investimento concentram 14,88 M€, enquanto 51 ações de estudos, planos e capacitação somam 1,40 M€.",
     bars: [
       { label: "31 Ações de Investimento (91%)", val: "14 880 500 €", pct: 91.42, color: "#006837" },
-      { label: "51 Ações de Despesa Corrente (9%)", val: "1 397 000 €", pct: 8.58, color: "#6b7280" }
+      { label: "51 Ações de Despesa Corrente (9%)", val: "1 397 000 €", pct: 8.58, color: "#4b5563" }
     ]
   },
   {
